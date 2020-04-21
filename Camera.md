@@ -1,4 +1,4 @@
-## Camera controls
+## Controls
 The player can move the camera in with the W, A, S and D keys. The camera will move forward, left, backward and right respectively to the given input. The camera can also be zoomed in by scrolling the mouse scroll wheel backwards and forwards.
 
 The in-game camera itself is a prefab within Unity. The main camera is added as a child to an empty GameObject called the CameraController. This simplifies the movement of the camera significantly. For simple horizontal and vertical movement, the CameraController is moved and with it, the main camera as well. More sophisticated movement, such as camera rotation, is applied to the main camera object itself.
