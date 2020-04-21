@@ -25,5 +25,3 @@ return new Vector3
     z = cameraPosition.z + (float) localTargetZ
 };
 ```
-
-UNFINISHED
