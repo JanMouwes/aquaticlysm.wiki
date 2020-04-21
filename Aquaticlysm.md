@@ -4,4 +4,6 @@ The world is not as it was. Global warming ran its course and now the mainland i
 In this Real Time Strategy-game you will play as a group of survivors and try to make sure your members don’t die. Manage resources such as wood and food, lead expedi0ons and build up your ﬂoating settlement. Experience the story that unfolds through the choices you make.
 
 # Setting
-The game will use themes like solarpunk, survival and teamwork and will feature post-apocalyptic and oceanic themes. Heavily inspired by games such as Rimworld, Age of Empires, Sunless Sea, Frostpunk and They Are Billions
+The game will use themes like solarpunk, survival and teamwork and will feature post-apocalyptic and oceanic themes. Heavily inspired by games such as Rimworld, Age of Empires, Sunless Sea, Frostpunk and They Are Billions.
+
+# Game Flow
