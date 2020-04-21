@@ -13,7 +13,7 @@ The in-game camera itself is a prefab within Unity. The main camera is added as 
 
 ### Orbiting
 
-The buttons *Q* and *E* can be used to orbit the camera around the point it is looking at. The camera will orbit at 90 degrees per second, so it will take four seconds to rotate around the centre.
+The buttons **Q** and **E** can be used to orbit the camera around the point it is looking at. The camera will orbit at 90 degrees per second, so it will take four seconds to rotate around the centre.
 
 The point the camera is looking at is calculated as such:
  ```c#
