@@ -1,3 +1,3 @@
 [text]
 
-![UI Concept](https://i.imgur.com/nyu7uFl.png)
+![UI Concept](https://i.imgur.com/FrHd7gd.png)
