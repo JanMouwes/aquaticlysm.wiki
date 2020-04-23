@@ -7,5 +7,10 @@ In the update method its checked if mouse left button is clicked and if so, a r
 [agent controls introduction, navmesh, navmeshagent, raycasting from camera, agent.destination]
 
 // about shader script
-https://docs.unity3d.com/Manual/SL-VertexFragmentShaderExamples.html
-https://www.youtube.com/watch?time_continue=1022&v=SlTkBe4YNbo&feature=emb_logo
+<https://docs.unity3d.com/Manual/SL-VertexFragmentShaderExamples.html>
+<https://www.youtube.com/watch?time_continue=1022&v=SlTkBe4YNbo&feature=emb_logo>
+
+***
+
+
+
