@@ -15,17 +15,23 @@ Every implementation should follow the following guidelines:
 There are a couple of ways to Spawn game objects.
 
 ### Spawn
-`SpawnController.Instance.Spawn(prefab, Vector3.zero);`
+```c#
+SpawnController.Instance.Spawn(prefab, Vector3.zero);
+```
 
 The above code instantiates a GameObject within the scene at the desired _Vector3_ position and adds it to the SpawnController Dictionary. This works, but now there is no of accessing the object or eventually destroy it.
 
 To actually use the GameObject the ID needs to be stored locally, like so:
 
-`int objectID = SpawnController.Instance.Spawn(prefab, Vector3.zero);`
+```c#
+int objectID = SpawnController.Instance.Spawn(prefab, Vector3.zero);
+```
 
 The ID is now stored locally and can be accessed with the _GetGameObject_ function:
 
-`SpawnController.Instance.GetGameObject(objectID);`
+```c#
+SpawnController.Instance.GetGameObject(objectID);
+```
 
 This returns a GameObject which is manipulatable by the programmer. The GameObject can also be stored, but always make sure that you keep track of the object ID.
 
@@ -34,18 +40,24 @@ For storing multiple GameObjects, a data structure like a list or array is used.
 ### SpawnTuple
 If the programmer knows that the GameObject needs to be accessed continuously, it might be better to store the GameObject locally aswell. The function _SpawnTuple_ returns a Tuple with the object ID and the GameObject.
 
-`Tuple<int, GameObject> tupleObject = SpawnController.Instance.SpawnTuple(prefab, Vector3.zero);`
+```c#
+Tuple<int, GameObject> tupleObject = SpawnController.Instance.SpawnTuple(prefab, Vector3.zero);
+```
 
 The programmer can now simply call `tupleObject.Item2` to access the GameObject.
 
 ### Destroy
 Destroying a GameObject is a matter of calling the _DestroyGameObject_ function with the object ID as a parameter.
 
-`DestroyGameObject(objectID);`
+```c#
+DestroyGameObject(objectID);
+```
 
 Or, if using a Tuple:
 
-`DestroyGameObject(tupleObject.Item1);`
+```c#
+DestroyGameObject(tupleObject.Item1);
+```
 
 ## Prefabs
 The SpawnController makes working with prefabs easier, because a tailormade implementation can be built in accordance to the needs of a given situation. Any prefab can be inserted and can subsequently be spawned and destroyed. 
