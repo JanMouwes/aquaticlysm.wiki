@@ -8,3 +8,4 @@ In the update method its checked if mouse left button is clicked and if so, a r
 
 // about shader script
 https://docs.unity3d.com/Manual/SL-VertexFragmentShaderExamples.html
+https://www.youtube.com/watch?time_continue=1022&v=SlTkBe4YNbo&feature=emb_logo
