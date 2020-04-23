@@ -11,7 +11,7 @@ Every implementation should follow the following guidelines:
 * When spawning a GameObject, save the ID locally.
 * Make public GameObjects and drag your prefabs into them via the inspector.
 
-## Using the _Spawn_ functions
+## Using the SpawnController
 There are a couple of ways to Spawn game objects.
 
 ### Spawn
@@ -39,3 +39,10 @@ If the programmer knows that the GameObject needs to be accessed continuously, i
 The programmer can now simply call `tupleObject.Item2` to access the GameObject.
 
 ### Destroy
+Destroying a GameObject is a matter of calling the _DestroyGameObject_ function with the object ID as a parameter.
+
+`DestroyGameObject(objectID);`
+
+Or, if using a Tuple:
+
+`DestroyGameObject(tupleObject.Item1);`
