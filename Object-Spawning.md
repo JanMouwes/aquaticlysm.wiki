@@ -1,7 +1,7 @@
 Creating and destroying GameObjects is already a relatively easy task in Unity. To facilitate the needs of Aquaticlysm, some additional functionality is needed. 
 
 A single GameObject called the SpawnController is needed inside a scene to instantiate and destroy entities in the game. 
-The SpawnController itself is a Singleton, meaning there is only a single instance of it running at a time. The Controller keeps track of all the GameObjects that it has created inside of a Dictionary, with an integer as the key and a GameObject as its corresponding value. The SpawnController assigns a unique ID to every created GameObject. This ID is received when the _Spawn_ function is called and is also used to later destroy the game object.
+The SpawnController itself is a Singleton, meaning there is only a single instance of it running at a time. The Controller keeps track of all the GameObjects that it has created inside of a Dictionary, with an integer as the key and a GameObject as its corresponding value. The SpawnController assigns a unique ID to every created GameObject. This ID is received when the _Spawn_ function is called and is also used to destroy the game object later.
 
 # Working with the SpawnController
 The SpawnController is very easy to work with. This controller is responsible for spawning and destroying game objects and keeping track of all of them. Using the controller is up to the programmer, as each individual implementation can differ.
@@ -38,7 +38,7 @@ This returns a GameObject which is manipulatable by the programmer. The GameObje
 For storing multiple GameObjects, a data structure like a list or array is used.
 
 ### SpawnTuple
-If the programmer knows that the GameObject needs to be accessed continuously, it might be better to store the GameObject locally aswell. The function _SpawnTuple_ returns a Tuple with the object ID and the GameObject.
+If the programmer knows that the GameObject needs to be accessed continuously, it might be better to store the GameObject locally. The function _SpawnTuple_ returns a Tuple with the object ID and the GameObject.
 
 ```c#
 Tuple<int, GameObject> tupleObject = SpawnController.Instance.SpawnTuple(prefab, Vector3.zero);
@@ -61,3 +61,4 @@ DestroyGameObject(tupleObject.Item1);
 
 ## Prefabs
 The SpawnController makes working with prefabs easier, because a tailormade implementation can be built in accordance to the needs of a given situation. Any prefab can be inserted and can subsequently be spawned and destroyed. 
+The Spawn functions take a _GameObject_ as a parameter. This parameter is explicitly meant to be a prefab.
