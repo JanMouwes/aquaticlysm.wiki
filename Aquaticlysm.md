@@ -7,4 +7,4 @@ In this Real Time Strategy-game you will play as a group of survivors and try to
 The game will use themes like solarpunk, survival and teamwork and will feature post-apocalyptic and oceanic themes. Heavily inspired by games such as Rimworld, Age of Empires, Sunless Sea, Frostpunk and They Are Billions.
 
 ## Game Flow
-![Game Flow Diagram](https://i.imgur.com/Xp4TqPR.png)
+![Game Flow Diagram](https://github.com/JanMouwes/aquaticlysm/blob/develop/docs/Game%20flow%20states.png)
