@@ -46,3 +46,6 @@ Destroying a GameObject is a matter of calling the _DestroyGameObject_ function 
 Or, if using a Tuple:
 
 `DestroyGameObject(tupleObject.Item1);`
+
+## Prefabs
+The SpawnController makes working with prefabs easier, because a tailormade implementation can be built in accordance to the needs of a given situation. Any prefab can be inserted and can subsequently be spawned and destroyed. 
