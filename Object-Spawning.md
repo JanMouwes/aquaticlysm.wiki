@@ -1,4 +1,4 @@
-Creating and destroying GameObjects is already a relatively easy task in Unity. To facilitate the needs of Aquaticlysm, some additional functionality was needed. 
+Creating and destroying GameObjects is already a relatively easy task in Unity. To facilitate the needs of Aquaticlysm, some additional functionality is needed. 
 
 A single GameObject called the SpawnController is needed inside a scene to instantiate and destroy entities in the game. 
 The SpawnController itself is a Singleton, meaning there is only a single instance of it running at a time. The Controller keeps track of all the GameObjects that it has created inside of a Dictionary, with an integer as the key and a GameObject as its corresponding value. The SpawnController assigns a unique ID to every created GameObject. This ID is received when the _Spawn_ function is called and is also used to later destroy the game object.
@@ -17,7 +17,7 @@ There are a couple of ways to Spawn game objects.
 ### Spawn
 `SpawnController.Instance.Spawn(prefab, Vector3.zero);`
 
-The above code instantiates a GameObject within the scene and adds it to the SpawnController Dictionary at the desired _Vector3_ position. This works, but now there is no of accessing the object or eventually destroy it.
+The above code instantiates a GameObject within the scene at the desired _Vector3_ position and adds it to the SpawnController Dictionary. This works, but now there is no of accessing the object or eventually destroy it.
 
 To actually use the GameObject the ID needs to be stored locally, like so:
 
@@ -29,8 +29,13 @@ The ID is now stored locally and can be accessed with the _GetGameObject_ functi
 
 This returns a GameObject which is manipulatable by the programmer. The GameObject can also be stored, but always make sure that you keep track of the object ID.
 
-For storing multiple GameObjects, a list or array is used.
+For storing multiple GameObjects, a data structure like a list or array is used.
 
 ### SpawnTuple
+If the programmer knows that the GameObject needs to be accessed continuously, it might be better to store the GameObject locally aswell. The function _SpawnTuple_ returns a Tuple with the object ID and the GameObject.
+
+`Tuple<int, GameObject> tupleObject = SpawnController.Instance.SpawnTuple(prefab, Vector3.zero);`
+
+The programmer can now simply call `tupleObject.Item2` to access the GameObject.
 
 ### Destroy
