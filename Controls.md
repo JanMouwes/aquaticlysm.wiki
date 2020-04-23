@@ -7,10 +7,15 @@ In the update method its checked if mouse left button is clicked and if so, a r
 [agent controls introduction, navmesh, navmeshagent, raycasting from camera, agent.destination]
 
 // about shader script
-<https://docs.unity3d.com/Manual/SL-VertexFragmentShaderExamples.html>
-<https://www.youtube.com/watch?time_continue=1022&v=SlTkBe4YNbo&feature=emb_logo>
+https://docs.unity3d.com/Manual/SL-VertexFragmentShaderExamples.html
+https://www.youtube.com/watch?time_continue=1022&v=SlTkBe4YNbo&feature=emb_logo
 
 ***
+## Agent controls autonomous
+Agent controls who are not controlled by a player will move autonomous trough the world.
+it's done by setting the destination. if it reached the goal it would decide what tho do next.
+
+
 
 
 
