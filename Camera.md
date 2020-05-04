@@ -25,3 +25,6 @@ return new Vector3
     z = cameraPosition.z + (float) localTargetZ
 };
 ```
+
+### Minimap camera
+An orthographic camera is used to display a top down view of the map. The orthographic cameras position is determined by the camera controller of the main camera. It’s important to note that the target position of the camera controller is used instead of the actual position, this prevents the glitching behaviour in the camera.
