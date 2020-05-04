@@ -57,5 +57,8 @@ Or, using a Tuple:
 DestroyGameObject(tupleObject.Item1);
 ```
 
+## Selectables
+Selecting objects can be achieved by adding the selectable component to the object. All the selectable objects will be automatically registered in the selection controller. From this point onwards the selectable controller will be aware of the object and further action is possible.
+
 ## Prefabs
 The SpawnController makes working with prefabs easier, because any prefab can be inserted and be spawned and destroyed. 
