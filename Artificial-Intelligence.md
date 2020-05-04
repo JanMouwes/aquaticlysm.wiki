@@ -4,10 +4,9 @@ Each agent has a high-level composite goal ThinkGoal, that the agent uses to det
 
 ThinkGoal gets an instance of the agents PlayerScript to determine whether the agent has needs that it needs to attend to. If a need is not currently being taken care of, it is added to the sub goal list.
 
-`if (_playerScript.energyLevel < 10 && gameObject.GetComponent<RestGoal>() == null)
-        {
-            RestGoal restGoal = gameObject.AddComponent<RestGoal>();
-            AddSubGoal(restGoal);
-        }`
+`if (_playerScript.energyLevel < 10 && gameObject.GetComponent<RestGoal>() == null) { 
+RestGoal restGoal = gameObject.AddComponent<RestGoal>();
+AddSubGoal(restGoal);
+}`
 
 
