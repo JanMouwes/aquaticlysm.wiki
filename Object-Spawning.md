@@ -27,7 +27,11 @@ To actually use the GameObject it needs to be stored, like so:
 (int id, GameObject entity) = SpawnController.Instance.Spawn(prefab, Vector3.zero);
 ```
 
-The ID and the GameObject instance are now stored directly in a C# tuple type.
+The Spawn function returns a C# tuple type. The ID and the GameObject instance are now stored directly in two separate variables _id_ and _entity_.
+
+### SpawnController.GetEntity
+
+A GameObject is always retrievable by calling `SpawnController.Instance.GetEntity()`.
 
 ```c#
 GameObject gameObject = SpawnController.Instance.GetEntity(id);
@@ -35,16 +39,7 @@ GameObject gameObject = SpawnController.Instance.GetEntity(id);
 
 This returns a GameObject which is manipulatable by the programmer. The GameObject can also be stored, but always make sure that you keep track of the object's ID.
 
-### SpawnController.SpawnTuple
-If the programmer knows that the GameObject needs to be accessed continuously, it might be better to store the GameObject directly. `SpawnController.SpawnTuple()` returns a Tuple that contains the object ID and the GameObject itself.
-
-```c#
-Tuple<int, GameObject> tupleObject = SpawnController.Instance.SpawnTuple(prefab, Vector3.zero);
-```
-
-The programmer can now simply call `tupleObject.Item2` to access the GameObject.
-
-### SpawnController.Destroy
+### SpawnController.DestroyEntity
 Destroying a GameObject is a matter of calling `SpawnController.DestroyEntity()` with the object ID as a parameter:
 
 ```c#
