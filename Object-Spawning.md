@@ -1,35 +1,37 @@
 Creating and destroying GameObjects is already a relatively easy task in Unity. However, to facilitate the needs of Aquaticlysm, some additional functionality is needed. 
 
-The SpawnController is responsible for instantiating and destroying entities in the game. 
-There is only one single instance of the SpawnController available at a time, which can be accessed through `SpawnController.Instance`.
+The PrefabInstanceManager (PIM) is responsible for easily instantiating and destroying prefabs in the game.
+There is only one single instance of the PIM available at a time, which can be accessed through `PrefabInstanceManager .Instance`.
 
-The SpawnController assigns a unique ID to every instantiated GameObject. This ID is returned when calling `SpawnController.Spawn()`. The ID is used to identify the entities and can also be used to destroy the game object by calling `GameController.DestroyGameObject()`.
+When a GameObject gets instantiated, it is assigned a unique ID by Unity. The PIM uses this ID as a key within a dictionary in which the GameObject will be stored. The ID is used to identify the entities and can also be used to destroy the game object by calling `PrefabInstanceManager.DestroyEntity()`.
 
-# Using the SpawnController
+# Using the PrefabInstanceManager
 Every implementation should follow the following guidelines:
 
-* When spawning a GameObject, save the ID locally.
 * Make public GameObjects and drag your prefabs into them via the inspector.
+* Make sure to call the `DestroyEntity` function within the _PrefabInstanceManager_ when deleting GameObjects.
 
 ## Usage
 There are a couple of ways to spawn game objects.
 
-### SpawnController.Spawn
+### PrefabInstanceManager.Spawn
+
 ```c#
-SpawnController.Instance.Spawn(prefab, Vector3.zero);
+PrefabInstanceManager.Instance.Spawn(prefab, Vector3.zero);
 ```
 
 The above code instantiates a GameObject within the scene at (0, 0, 0). However, now there is no way of accessing the game-object, so it cannot be destroyed either.
 
 To actually use the GameObject it needs to be stored, like so:
 
+
 ```c#
-(int id, GameObject entity) = SpawnController.Instance.Spawn(prefab, Vector3.zero);
+GameObject entity = SpawnController.Instance.Spawn(prefab, Vector3.zero);
 ```
 
-The Spawn function returns a C# tuple type. The ID and the GameObject instance are now stored directly in two separate variables _id_ and _entity_.
+The Spawn function returns an instance of a prefab in the form of a GameObject.
 
-### SpawnController.GetEntity
+### PrefabInstanceManager.GetEntity
 
 A GameObject is always retrievable by calling `SpawnController.Instance.GetEntity()`.
 
@@ -39,7 +41,7 @@ GameObject gameObject = SpawnController.Instance.GetEntity(id);
 
 This returns a GameObject which is manipulatable by the programmer. The GameObject can also be stored, but always make sure that you keep track of the object's ID.
 
-### SpawnController.DestroyEntity
+### PrefabInstanceManager.DestroyEntity
 Destroying a GameObject is a matter of calling `SpawnController.DestroyEntity()` with the object ID as a parameter:
 
 ```c#
