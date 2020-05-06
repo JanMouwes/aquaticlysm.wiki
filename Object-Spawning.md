@@ -1,7 +1,7 @@
 Creating and destroying GameObjects is already a relatively easy task in Unity. However, to facilitate the needs of Aquaticlysm, some additional functionality is needed. 
 
 The SpawnController is responsible for instantiating and destroying entities in the game. 
-There is only one single instance of the SpawnController available at a time, which can be accessed through `SpawnController.Instance`. 
+There is only one single instance of the SpawnController available at a time, which can be accessed through `SpawnController.Instance`.
 
 The SpawnController assigns a unique ID to every instantiated GameObject. This ID is returned when calling `SpawnController.Spawn()`. The ID is used to identify the entities and can also be used to destroy the game object by calling `GameController.DestroyGameObject()`.
 
@@ -21,16 +21,16 @@ SpawnController.Instance.Spawn(prefab, Vector3.zero);
 
 The above code instantiates a GameObject within the scene at (0, 0, 0). However, now there is no way of accessing the game-object, so it cannot be destroyed either.
 
-To actually use the GameObject the ID needs to be stored, like so:
+To actually use the GameObject it needs to be stored, like so:
 
 ```c#
-int id = SpawnController.Instance.Spawn(prefab, Vector3.zero);
+(int id, GameObject entity) = SpawnController.Instance.Spawn(prefab, Vector3.zero);
 ```
 
-The ID is now stored and can be used to retrieve the game-object with `SpawnController.GetGameObject()`:
+The ID and the GameObject instance are now stored directly in a C# tuple type.
 
 ```c#
-GameObject gameObject = SpawnController.Instance.GetGameObject(objectID);
+GameObject gameObject = SpawnController.Instance.GetEntity(id);
 ```
 
 This returns a GameObject which is manipulatable by the programmer. The GameObject can also be stored, but always make sure that you keep track of the object's ID.
@@ -44,17 +44,11 @@ Tuple<int, GameObject> tupleObject = SpawnController.Instance.SpawnTuple(prefab,
 
 The programmer can now simply call `tupleObject.Item2` to access the GameObject.
 
-### SpawnController.DestroyGameObject
-Destroying a GameObject is a matter of calling `SpawnController.DestroyGameObject()` with the object ID as a parameter:
+### SpawnController.Destroy
+Destroying a GameObject is a matter of calling `SpawnController.DestroyEntity()` with the object ID as a parameter:
 
 ```c#
-DestroyGameObject(objectId);
-```
-
-Or, using a Tuple:
-
-```c#
-DestroyGameObject(tupleObject.Item1);
+SpawnController.Instance.DestroyEntity(id);
 ```
 
 ## Selectables
