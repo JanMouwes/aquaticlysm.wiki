@@ -1,6 +1,6 @@
 Creating and destroying GameObjects is already a relatively easy task in Unity. However, to facilitate the needs of Aquaticlysm, some additional functionality is needed. 
 
-The PrefabInstanceManager (PIM) is responsible for easily instantiating and destroying prefabs in the game.
+The **PrefabInstanceManager (PIM)** is responsible for easily instantiating and destroying prefabs in the game.
 There is only one single instance of the PIM available at a time, which can be accessed through `PrefabInstanceManager .Instance`.
 
 When a GameObject gets instantiated, it is assigned a unique ID by Unity. The PIM uses this ID as a key within a dictionary in which the GameObject will be stored. The ID is used to identify the entities and can also be used to destroy the game object by calling `PrefabInstanceManager.DestroyEntity()`.
@@ -14,7 +14,7 @@ Every implementation should follow the following guidelines:
 ## Usage
 There are a couple of ways to spawn game objects.
 
-### PrefabInstanceManager.Spawn
+### Spawning prefab instances
 
 ```c#
 PrefabInstanceManager.Instance.Spawn(prefab, Vector3.zero);
@@ -30,8 +30,9 @@ GameObject entity = SpawnController.Instance.Spawn(prefab, Vector3.zero);
 ```
 
 The Spawn function returns an instance of a prefab in the form of a GameObject.
+The **prefab** parameter is used to spawn an instance of a given prefab. A Script that would utilize the PIM would contain all the prefabs that the user wants to instantiate instances of locally. 
 
-### PrefabInstanceManager.GetEntity
+### Getting instances via ID
 
 A GameObject is always retrievable by calling `SpawnController.Instance.GetEntity()`.
 
@@ -41,7 +42,7 @@ GameObject gameObject = SpawnController.Instance.GetEntity(id);
 
 This returns a GameObject which is manipulatable by the programmer. The GameObject can also be stored, but always make sure that you keep track of the object's ID.
 
-### PrefabInstanceManager.DestroyEntity
+### Destroying entity instances
 Destroying a GameObject is a matter of calling `SpawnController.DestroyEntity()` with the object ID as a parameter:
 
 ```c#
