@@ -24,7 +24,7 @@ public override void Terminate()
 }
 ```
 
-ThinkGoal gets an instance of the agents PlayerScript to determine whether the agent has needs that it needs to attend to. If a need is not currently being taken care of, it is added to the subgoal list and so the agent gets a new goal.
+**ThinkGoal** gets an instance of the agent's `PlayerScript` to determine whether the agent has needs that it needs to attend to. If a need is not currently being taken care of, it is added to the subgoal list and so the agent gets a new goal.
 
 ```C#
 if (_playerScript.energyLevel < 10 && gameObject.GetComponent<RestGoal>() == null) 
