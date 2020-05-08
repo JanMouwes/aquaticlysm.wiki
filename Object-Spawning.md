@@ -1,7 +1,7 @@
 Creating and destroying GameObjects is already a relatively easy task in Unity. However, to facilitate the needs of Aquaticlysm, some additional functionality is needed. 
 
 The **PrefabInstanceManager (PIM)** is responsible for easily instantiating and destroying prefabs in the game.
-There is only one single instance of the PIM available at a time, which can be accessed through `PrefabInstanceManager .Instance`.
+There is only one single instance of the PIM available at a time, which can be accessed through `PrefabInstanceManager.Instance`.
 
 When a GameObject gets instantiated, it is assigned a unique ID by Unity. The PIM uses this ID as a key within a dictionary in which the GameObject will be stored. The ID is used to identify the entities and can also be used to destroy the game object by calling `PrefabInstanceManager.DestroyEntity()`.
 
