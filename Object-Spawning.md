@@ -1,4 +1,4 @@
-Creating and destroying GameObjects is already a relatively easy task in Unity. However, to facilitate the needs of Aquaticlysm, some additional functionality is needed. 
+Creating and destroying GameObjects is already a relatively easy task in Unity. However, Unity lacks the ability to track objects by their ids. 
 
 The **PrefabInstanceManager (PIM)** is responsible for easily instantiating and destroying prefabs in the game.
 There is only one single instance of the PIM available at a time, which can be accessed through `PrefabInstanceManager.Instance`.
