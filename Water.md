@@ -11,3 +11,4 @@ Which side a triangle is visible from is determined by the orientation of its ve
 
 Perlin noise is a procedural texture primitive, a type of gradient noise used by visual effects artists to increase the appearance of realism in computer graphics. Within our game the noise is used to make waves as it moves the vertices up and down.
 
+[Improving Noise by Ken Perlin ](https://mrl.nyu.edu/~perlin/paper445.pdf)
