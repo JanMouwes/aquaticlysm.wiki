@@ -1,4 +1,4 @@
-To create a familiar water environment, the decision was made to create our own water shader. This was achieved by creating a procedural generated grid, a water material and some noise to make the water move.
+To create a familiar water environment, the decision was made to create our own water shader. This was achieved by creating a procedurally generated grid, a water material and some noise to animate the water.
 
 ## Procedural Grid Generation
 For the procedurally generated plane, a grid is created which consists of square tiles. The first step in creating the grid is generating a field of vertices by a certain size. The second and final step is actually creating the mesh, which is done by creating triangles. Triangles are defined via an array of vertex indices. As each triangle has three points, three consecutive indices describe one triangle. 
