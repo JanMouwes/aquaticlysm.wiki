@@ -1,8 +1,10 @@
 # Goal Driven Behaviour
 
-Each agent has a high-level composite goal ThinkGoal, that the agent uses to determine whether it needs to meet a specific strategy. Since forming a strategy the agent could need bigger goals like Build a Boat and smaller tasks like Get Wood, the goal system inherits a class BaseGoal. Then to create a strategy the agent's composite goal creates a list of subgoals it needs to meet in order to succeed.
+Each agent has a high-level composite goal **ThinkGoal**, that the agent uses to determine whether it needs to meet a specific strategy. Since forming a strategy the agent could need bigger goals like constructing a boat and smaller tasks like gathering wood. 
 
-The goal system makes use of methods Activate(), Process() and Terminate(). Activation is for initializing the state of the goal and setting other useful information into place.
+The goal system inherits a class **BaseGoal**. Then to create a strategy the agent's composite goal creates a list of subgoals it needs to meet in order to succeed.
+
+The goal system makes use of methods `Activate()`, `Process()` and `Terminate()`. The `Activate()` function initializes the state of the goal and sets other useful information into place.
 
 ```C#
 public override void Activate() 
