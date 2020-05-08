@@ -29,8 +29,8 @@ To actually use the GameObject it needs to be stored, like so:
 GameObject entity = SpawnController.Instance.Spawn(prefab, Vector3.zero);
 ```
 
-The Spawn function returns an instance of a prefab in the form of a GameObject.
-The **prefab** parameter is used to spawn an instance of a given prefab. A Script that would utilize the PIM would contain all the prefabs that the user wants to instantiate instances of locally. 
+The Spawn-function returns an instance of a prefab in the form of a GameObject.
+The **prefab** parameter is used to spawn an instance of a given prefab. A script that would utilize the PIM would contain all the prefabs that the user wants to instantiate instances of locally. 
 
 ### Getting instances via ID
 
