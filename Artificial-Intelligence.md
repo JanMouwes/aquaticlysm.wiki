@@ -4,7 +4,7 @@ Each agent has a high-level composite goal **ThinkGoal**, that the agent uses to
 
 The goal system inherits a class **BaseGoal**. Then to create a strategy the agent's composite goal creates a list of subgoals it needs to meet in order to succeed.
 
-
+![Goal system](https://github.com/JanMouwes/aquaticlysm/blob/develop/docs/image.png)
 
 The goal system makes use of methods `Activate()`, `Process()` and `Terminate()`. The `Activate()` function initializes the state of the goal and sets other useful information into place.
 
