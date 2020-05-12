@@ -8,3 +8,5 @@
 Every selectable and buildable entity has a material that uses a shader called Outline to highlight currently selected entities.
 
 The Outline shader creates the outline by expanding the vertices of the highlighted object and then rendering it in selected color in front of everything else, but the object itself.
+
+Toggling the shader is not supported in Unity, so changing between the highlighted and the normal material is handled by SwitchToMaterial method.
