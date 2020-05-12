@@ -1,4 +1,4 @@
-## Selecting Selectable Entities
+## Selecting Multiple Agents
 Selecting selectables like units, boats, and buildings can be achieved by pressing the **left mouse button** on the desired selectable. Selecting multiple selectables at once is limited to selectables with the tag Character or Boat as you might want to select multiple characters or boats at once.
 
 ## Agent Controls
