@@ -18,7 +18,7 @@ https://www.youtube.com/watch?v=OOkVADKo0IM
 Agent controls that are not controlled by a player will move autonomously through the world. It's done by setting the destination. When the agent has reached the goal, it would decide what to do next.
 
 ## NavMesh
-A NavMesh is a mesh with vertices that are placed on top of movable surfaces. this Mesh is then used for the navigation of so-called agent to walk over. A mesh is used so that you can use a search algorithm to find a path to a target on the mesh. The default NavMash needs to be baked before you can use it. This makes it so that it can't be changed on runtime. Unity supplies other components for navmesh on their [Github](https://github.com/Unity-Technologies/NavMeshComponents). these components make it so that you can change the NavMesh on runtime.
+A NavMesh is a mesh with vertices that are placed on top of movable surfaces. NavMesh is then used for the navigation of the agent as walkable area. A mesh is used so that a search algorithm can be used to find a path to a target on the walkable area. The default NavMash needs to be baked before it can be used and then it needs to be updated, if the walkable area changes during gameplay. Unity supplies other components for NavMesh on their [Github](https://github.com/Unity-Technologies/NavMeshComponents). These components make it possible to change the NavMesh on runtime, like when new docks are build for the agents to walk on.
 
 
 
