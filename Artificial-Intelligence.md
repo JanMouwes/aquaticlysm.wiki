@@ -1,6 +1,12 @@
 # Goal Driven Behaviour
 
-Each agent has a high-level composite goal **ThinkGoal**, that the agent uses to determine whether it needs to meet a specific strategy. Since forming a strategy the agent could need bigger goals like constructing a boat and smaller tasks like gathering wood. 
+Each agent has a high-level composite goal **ThinkGoal**, that the agent uses to determine whether it needs to meet a specific strategy. Since forming a strategy the agent could need bigger goals like constructing a boat and smaller tasks like gathering wood. Agents needs and strategy processing is called from its update function.
+
+`    private void Update()
+    {
+        energyLevel -= 8 * Time.deltaTime;
+        _brain.Process();
+    }`
 
 The goal system inherits a class **BaseGoal**. Then to create a strategy the agent's composite goal creates a list of subgoals - composite or atomic - it needs to meet in order to succeed.
 
