@@ -1,6 +1,6 @@
 # Goal Driven Behaviour
 
-Each agent has a high-level composite goal **ThinkGoal**, that the agent uses to determine whether it needs to meet a specific strategy. Since forming a strategy the agent could need bigger goals like constructing a boat and smaller tasks like gathering wood. Agents needs and strategy processing is called from its update function.
+Each agent has a high-level composite goal **ThinkGoal**, that the agent uses to determine whether it needs to meet a specific strategy. Since forming a strategy the agent could need bigger goals like constructing a boat and smaller tasks like gathering wood. Agents needs and strategy processing is called from its update function. Usage of deltaTime makes sure that a specific need updates smoothly.
 
 `    private void Update()
     {
