@@ -15,4 +15,5 @@ TODO
 
 #### Adding goals
 
-##### GoalCommand
+#### GoalCommand
+![GoalCommand](https://i.imgur.com/EF3SBiO.png)
