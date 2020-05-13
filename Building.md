@@ -13,7 +13,7 @@ Updating a newly created dock is done by a method UpdateCurrentEntity. This meth
 
 # Snapping
 
-Snapping happens during building, when the cursor is near another snappable building. 
+Snapping happens during building when the cursor is near another building to make placing of new buildings easier. Snapping takes advantage of colliders placed on game objects and calculates possible placing positions with preset offset from the nearest collider.
 
 ## Usage
 ```c#
