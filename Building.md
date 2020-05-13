@@ -17,9 +17,11 @@ Snapping happens during building, when the cursor is near another snappable buil
 
 ## Usage
 ```c#
+GameObject entity = this.gameObject;
+Vector3 target = new Vector3(3, 0, 3);
 float snapDistance = 3f;
 float offset = 0.2f;
 Vector3 snapPoint;
 
-bool isNearSnappingPoint = [TODO DETERMINE CLASS].IsNearSnappingPoint(target, snapDistance, offset, out snapPoint);
+bool isNearSnappingPoint = SnappingUtil.TryGetSnappingPoint(target, snapDistance, offset, entity, out snapPoint);
 ```
