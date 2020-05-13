@@ -5,7 +5,7 @@
 
 ## Selection Shader
 
-Every selectable and buildable entity has a material that uses a shader called Outline to highlight currently selected entities.
+Every selectable and buildable entity has a material that uses a shader called Outline to highlight currently selected entities. Entities hold a script Selectable to take care of the switching of the materials.
 
 The Outline shader creates the outline by expanding the vertices of the highlighted object and then rendering it in selected color in front of everything else, but the object itself.
 
