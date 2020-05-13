@@ -7,3 +7,12 @@ The Character-prefab contains the Character-script. This script holds all charac
 
 ## Actions
 TODO
+
+### Usage
+
+#### ActionHandler
+> Implementation depends on individual classes...
+
+#### Adding goals
+
+##### GoalCommand
