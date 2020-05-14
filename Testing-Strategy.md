@@ -8,7 +8,9 @@ Within this project the Unity Test Framework (UTF) will be used alongside the Ar
 As far as execution goes, only important units of functionality will be tested to limit the total time testing the game. Therefore the Definition of Done (6.2) states that all unit tests have to pass. If they do not, the review will not be accepted. As mentioned before all unit tests use the AAA methodology and with that in mind a test can be created:
 
 **Arrange**: Set up an isolated environment with all the necessary elements.
+
 **Act**: Execute the unit of functionality that you want to test.
+
 **Assert**: Check if the result matches your hypothesis.
 
 ## Play Testing
