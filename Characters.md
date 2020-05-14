@@ -9,12 +9,6 @@ The Character-prefab contains the Character-script. This script holds all charac
 Characters and other selectable entities within Aquaticlysm need a way to deal with different actions and orders. When a particular Selectable is selected, and the player right clicks an object, the Selectable entity needs to know what type of object is clicked and will determine an appropriate action based on the clicked entity.
 
 ### Usage
-
-* SelectionController
-* Tag
-* ActionHandler
-* GoalCommand
-
 The SelectionController keeps track of all currently selected entities.
 The ActionController loops through these entities inside its Update() function.
 
