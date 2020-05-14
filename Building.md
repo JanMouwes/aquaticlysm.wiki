@@ -25,3 +25,4 @@ Vector3 snapPoint;
 
 bool isNearSnappingPoint = SnappingUtil.TryGetSnappingPoint(target, snapDistance, offset, entity, out snapPoint);
 ```
+
