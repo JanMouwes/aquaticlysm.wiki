@@ -58,7 +58,14 @@ This is achieved by utilizing a function delegate class `Func<GoalCommand, IGoal
 ```C#
 _actions[tag].Invoke(_goaldata);
 ```
-This results in a straightforward way to add goals to corresponding tags.
+Associating goals to different actions is made considerably accessible. To add a goal to this list, do the following inside the `InitGoals()` function:
 
-#### GoalCommand
+```C#
+goal = input => new Rest(input.Owner);
+_actions.Add("Rest", goal);
+```
+
+In this particular case, goal is a `Func<GoalCommand, IGoal>` object, and input is a `GoalCommand` object.
+Because the `Func<T,T>` class only allows for a single parameter as input, all the necessary input for every possible Goal is wrapped inside a single class called `GoalCommand`.
+
 ![GoalCommand](https://i.imgur.com/EF3SBiO.png)
