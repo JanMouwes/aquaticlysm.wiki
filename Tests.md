@@ -33,7 +33,7 @@
 
 | #4 | Camera Orbiting |
 | :-- | :-- |
-| **Scenario** | The player presses `Q or E` to orbit the camera clockwise or counterclockwise |
+| **Scenario** | The player presses `Q or E` to orbit the camera clockwise or counterclockwise. |
 | **Exceptions** | - |
 
 | Date | Findings |
@@ -42,22 +42,33 @@
 
 ***
 
+| #5 | UI Overview |
+| :-- | :-- |
+| **Scenario** | The user interface is responsive in different aspect ratio’s and visible on the screen. |
+| **Exceptions** | - |
+
+| Date | Findings |
+| --- | :-- |
+| 22-04-2020 | The user interface scales perfectly with the different resolutions. It might be a bit to big in smaller resolutions but I still have to encounter someone who uses a resolution smaller than 720p. |
+
+***
+
 | #22 | Units move to specified position |
 | :-- | :-- |
-| **Scenario** | The play field has a boat which can move to its set destination, which is done by a `left mouse click` |
+| **Scenario** | The play field has a boat which can move to its set destination, which is done by a `left mouse click`. |
 | **Exceptions** | - |
 
 | Date | Findings |
 | --- | :-- |
 | 20-04-2020 | The boat moves as intended the left mouse click to set the destination works with a limited range of 100. |
-| 14-05-2020 | This has now been integrated in `#29` |
+| 14-05-2020 | This has now been integrated in `#29`. |
 
 ***
 
 | #29 | Character Actions |
 | :-- | :-- |
 | **Scenario** | You select a character and then use the  `right mouse button` to click on an intractable object(Docks, Farms, Fisheries, etc...). Then the character should move to that place and interact with it. |
-| **Exceptions** | If the interaction between the character and the intractable object is not defined nothing will happen |
+| **Exceptions** | If the interaction between the character and the intractable object is not defined nothing will happen. |
 
 | Date | Findings |
 | --- | :-- |
