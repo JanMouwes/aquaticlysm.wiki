@@ -69,3 +69,5 @@ In this particular case, goal is a `Func<GoalCommand, IGoal>` object, and input 
 Because the `Func<T,T>` class only allows for a single parameter as input, all the necessary input for every possible Goal is wrapped inside a single class called `GoalCommand`.
 
 ![GoalCommand](https://i.imgur.com/EF3SBiO.png)
+
+If a goal needs additional information, this can simply be added to the GoalCommand class.
