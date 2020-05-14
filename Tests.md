@@ -42,6 +42,18 @@
 
 ***
 
+| #22 | Units move to specified position |
+| :-- | :-- |
+| **Scenario** | The play field has a boat which can move to its set destination, which is done by a `left mouse click` |
+| **Exceptions** | - |
+
+| Date | Findings |
+| --- | :-- |
+| 20-04-2020 | The boat moves as intended the left mouse click to set the destination works with a limited range of 100. |
+| 14-05-2020 | This has now been integrated in `#29` |
+
+***
+
 | #29 | Character Actions |
 | :-- | :-- |
 | **Scenario** | You select a character and then use the  `right mouse button` to click on an intractable object(Docks, Farms, Fisheries, etc...). Then the character should move to that place and interact with it. |
