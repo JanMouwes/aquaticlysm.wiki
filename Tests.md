@@ -67,6 +67,28 @@
 
 ***
 
+| #24 | Character spawning |
+| :-- | :-- |
+| **Scenario** | Spawn a prefab instance through the PrefabInstanceManager |
+| **Exceptions** | - |
+
+| Date | Findings |
+| --- | :-- |
+| 14-05-2020 | Successful spawning of prefab |
+
+***
+
+| #24 | Character destroying |
+| :-- | :-- |
+| **Scenario** | Destroy a prefab instance through the PrefabInstanceManager |
+| **Exceptions** | - |
+
+| Date | Findings |
+| --- | :-- |
+| 14-05-2020 | Successful destroying of prefab |
+
+***
+
 | #28 | Character AI Goals |
 | :-- | :-- |
 | **Scenario** | Character is idle until it’s energy level drops enough for it to need some rest. It then goes to the resting place to rest and when done, moves back out. |
