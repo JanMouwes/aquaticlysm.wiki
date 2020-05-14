@@ -87,3 +87,14 @@
 | 14-05-2020 | Everything seems to work as intended. |
 
 ***
+
+| #36 | Character Class |
+| :-- | :-- |
+| **Scenario** | There is a base character that can be used for all kind off things. |
+| **Exceptions** | - |
+
+| Date | Findings |
+| --- | :-- |
+| 14-05-2020 | It's minimal but works. |
+
+***
