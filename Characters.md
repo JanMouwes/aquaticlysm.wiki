@@ -47,7 +47,7 @@ The Character class uses a dictionary to associate tags with goals.
 private static Dictionary<string, Func<GoalCommand, IGoal>> _actions;
 ```
 If the tag sent by the ActionController exists within the dictionary, the linked goal is added to the Character's AI GoalBehaviour.
-This is achieved by utilizing a function delegate class `Func<GoalCommand, IGoal>`. This calls the function like this:
+This is achieved by utilizing a function delegate class `Func<GoalCommand, IGoal>`.
 ```C#
 public void ActionHandler(string tag, Vector3 position, bool priority) 
 {
