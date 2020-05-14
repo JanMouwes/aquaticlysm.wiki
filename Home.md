@@ -1,1 +1,3 @@
-Welcome to the aquaticlysm wiki!
+The world is not as it was. Global warming ran its course and now the mainland is uninhabitable. Those who survived ﬂed to sea and band together to stand a chance in this new world. But the sea is not your only enemy…
+ 
+In this Real Time Strategy-game you will play as a group of survivors and try to make sure your members don’t die. Manage resources such as wood and food, lead expeditions and build up your ﬂoating settlement. Experience the story that unfolds through the choices you make.
