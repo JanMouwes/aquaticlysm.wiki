@@ -65,6 +65,18 @@
 
 ***
 
+| #28 | Character AI Goals |
+| :-- | :-- |
+| **Scenario** | Character is idle until it’s energy level drops enough for it to need some rest. It then goes to the resting place to rest and when done, moves back out. |
+| **Exceptions** | - |
+
+| Date | Findings |
+| --- | :-- |
+| 04-05-2020 | For now this simple prototype, the goaling system works well. As suspected the character automatically detects when it needs rest and moves to the resting place and also gets rid of the rest goal after meeting it. |
+| 14-05-2020 | This system has been improved in `#29`, there are more options now. |
+
+***
+
 | #29 | Character Actions |
 | :-- | :-- |
 | **Scenario** | You select a character and then use the  `right mouse button` to click on an intractable object(Docks, Farms, Fisheries, etc...). Then the character should move to that place and interact with it. |
