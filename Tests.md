@@ -90,6 +90,17 @@
 
 ***
 
+| #35 | Basic Water |
+| :-- | :-- |
+| **Scenario** | The environment is loaded and water is generated with waves and shadows. |
+| **Exceptions** | - |
+
+| Date | Findings |
+| --- | :-- |
+| 15-05-2020 | Water seems to be there with waves and all, but the waves might go through the objects. |
+
+***
+
 | #36 | Character Class |
 | :-- | :-- |
 | **Scenario** | There is a base character that can be used for all kind off things. |
