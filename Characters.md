@@ -55,8 +55,16 @@ _actions[tag].Invoke(_goaldata);
 Associating goals to different actions is made considerably accessible. To add a goal to this list, do the following inside the `InitGoals()` function:
 
 ```C#
-goal = input => new Rest(input.Owner);
-_actions.Add("Rest", goal);
+private static void InitGoals()
+{
+    Func<GoalCommand, IGoal> goal;
+
+    goal = input => new MoveTo(input.Owner, input.Position);
+    _actions.Add("Walkway", goal);
+        
+    goal = input => new Rest(input.Owner);
+    _actions.Add("Rest", goal);
+}
 ```
 
 In this particular case, goal is a `Func<GoalCommand, IGoal>` object, and input is a `GoalCommand` object.
