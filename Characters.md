@@ -15,7 +15,8 @@ Characters and other selectable entities within Aquaticlysm need a way to deal w
 * ActionHandler
 * GoalCommand
 
-The ActionController loops through all the currently selected entities inside its Update() function. 
+The SelectionController keeps track of all currently selected entities.
+The ActionController loops through these entities inside its Update() function.
 
 ```C#
 
@@ -34,10 +35,21 @@ if (Input.GetButtonDown("RightMouseButton"))
 }
 
 ```
+
+This makes the ActionController responsible for detecting events like button clicks and to subsequently send these events to the individual selectables so that these can handle them.
+
 #### ActionHandler
-> Implementation depends on individual classes...
+
+To add the ability to be selected, a GameObject needs to implement the interface `ISelectable`. 
+This interface enforces an implementation of the `ActionHandler` function, which is called when the ActionController detects an action.
+
+The ActionController will send the tag of the entity that has been registered as clicked. This gives the implementation of the Selectable the responsibility to handle events individually.
 
 #### Adding goals
+Since implementation of action handling is up to individual selectables, the Character class has its own unique way to handle a large amount of different actions.
+
+The Character class uses a dictionary
+This results in a straightforward way to add goals to corresponding tags.
 
 #### GoalCommand
 ![GoalCommand](https://i.imgur.com/EF3SBiO.png)
