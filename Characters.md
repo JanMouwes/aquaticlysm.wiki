@@ -36,7 +36,7 @@ This makes the ActionController responsible for detecting events like button cli
 To add the ability to be selected, a GameObject needs to implement the interface `ISelectable`. 
 This interface enforces an implementation of the `ActionHandler` function, which is called when the ActionController detects an action.
 
-The ActionController will send the tag of the entity that has been registered as clicked. This gives the implementation of the Selectable the responsibility to handle events individually.
+The ActionController will send the **tag** of the entity that has been registered as clicked. This gives the implementation of the Selectable the responsibility to handle events individually.
 
 #### Adding goals
 Since implementation of action handling is up to individual selectables, the Character class has its own unique way to handle a large amount of different actions.
