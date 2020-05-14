@@ -49,7 +49,21 @@ private static Dictionary<string, Func<GoalCommand, IGoal>> _actions;
 If the tag sent by the ActionController exists within the dictionary, the linked goal is added to the Character's AI GoalBehaviour.
 This is achieved by utilizing a function delegate class `Func<GoalCommand, IGoal>`. This calls the function like this:
 ```C#
-_actions[tag].Invoke(_goaldata);
+public void ActionHandler(string tag, Vector3 position, bool priority) 
+{
+    if (_actions.ContainsKey(tag))
+    {
+        // Set the goal with the current data.
+        _goaldata.Position = position;
+        IGoal goal = _actions[tag].Invoke(_goaldata);
+        
+        // Add the goal to the brain.
+        if (priority)
+            _brain.AddSubGoal(goal);
+        else
+            _brain.PrioritizeSubGoal(goal);
+    }
+}
 ```
 Associating goals to different actions is made considerably accessible. To add a goal to this list, do the following inside the `InitGoals()` function:
 
