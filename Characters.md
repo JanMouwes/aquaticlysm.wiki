@@ -48,7 +48,16 @@ The ActionController will send the tag of the entity that has been registered as
 #### Adding goals
 Since implementation of action handling is up to individual selectables, the Character class has its own unique way to handle a large amount of different actions.
 
-The Character class uses a dictionary
+The Character class uses a dictionary to associate tags with goals.
+```C#
+// A dictionary with all the possible actions for the characters.
+private static Dictionary<string, Func<GoalCommand, IGoal>> _actions;
+```
+If the tag sent by the ActionController exists within the dictionary, the linked goal is added to the Character's AI GoalBehaviour.
+This is achieved by utilizing a function delegate class `Func<GoalCommand, IGoal>`. This calls the function like this:
+```C#
+_actions[tag].Invoke(_goaldata);
+```
 This results in a straightforward way to add goals to corresponding tags.
 
 #### GoalCommand
