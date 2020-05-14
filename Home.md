@@ -1,1 +1,1 @@
-aa
+Welcome to the aquaticlysm wiki!
