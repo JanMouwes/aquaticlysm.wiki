@@ -19,6 +19,7 @@ The player gathers resources to survive and improve the living conditions for th
 progression of the game it is possible to develop aquaculture and energy sources to further ensure the survival of the settlement.
 
 ![Aquaculture](https://github.com/JanMouwes/aquaticlysm/blob/master/docs/aquaculture.jpg)
+
 [Aquaculture, 2017](https://aquaculturemag.com/2017/10/03/bellona-solutions-for-sustainable-aquaculture/)
 
 ## Characters
