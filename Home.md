@@ -18,7 +18,7 @@ The milieu of the game takes place at sea, where a group of survivors has taken 
 The player gathers resources to survive and improve the living conditions for the group. This includes fishing, collecting and trading currency, food and wood. Trading with other settlements and arranging expeditions can lead to finding pieces of technology. An example of this kind of survival campaign could be taken from another RTS game. With
 progression of the game it is possible to develop aquaculture and energy sources to further ensure the survival of the settlement.
 
-
+![Aquaculture](https://github.com/JanMouwes/aquaticlysm/blob/master/docs/aquaculture.jpg)
 [Aquaculture, 2017](https://aquaculturemag.com/2017/10/03/bellona-solutions-for-sustainable-aquaculture/)
 
 ## Characters
