@@ -18,6 +18,8 @@ Which side a triangle is visible from is determined by the orientation of its ve
 
 A quad made with two triangles.
 
+![A quad made with two triangles.](https://catlikecoding.com/unity/tutorials/procedural-grid/03-quad.png)
+
 ## Perlin noise
 Perlin noise is a procedural texture primitive, a type of gradient noise used by visual effects artists to increase the appearance of realism in computer graphics. Within our game the noise is used to make waves as it moves the vertices up and down.
 
