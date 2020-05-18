@@ -23,4 +23,5 @@ A quad made with two triangles.
 ## Perlin noise
 Perlin noise is a procedural texture primitive, a type of gradient noise used by visual effects artists to increase the appearance of realism in computer graphics. Within our game the noise is used to make waves as it moves the vertices up and down.
 
-Improving Noise by Ken Perlin
+[Improving Noise by Ken Perlin ](https://mrl.nyu.edu/~perlin/paper445.pdf)
+
