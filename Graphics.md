@@ -3,6 +3,7 @@
 All of the 3D Models made by the project team are imported from Blender. Materials are then created and added on the models in Unity.
 
 
+![Fishing boat with materials on Unity](https://github.com/JanMouwes/aquaticlysm/blob/master/docs/fishingBoatMaterials.PNG)
 
 ## Selection
 
