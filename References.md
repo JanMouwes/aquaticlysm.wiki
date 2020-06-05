@@ -8,10 +8,6 @@ Trade alert: Mike Koenig - http://soundbible.com/1746-Ship-Bell.html
 
 Storm alert: http://soundbible.com/302-Thunder-Clap.html 
 
-## Images
+## Images and Icons
 
-Fishing hook: https://www.vhv.rs/viewpic/hbiwhJ_fishing-hook-svg-free-hd-png-download/
-
-Barrel: https://www.pngfuel.com/free-png/nzown
-
-Compass: https://www.vhv.rs/viewpic/hxhbRRx_compas-mentor-assistance-program-ucsd-hd-png-download/
+Electricity: https://fontawesome.com/icons/bolt?style=solid
