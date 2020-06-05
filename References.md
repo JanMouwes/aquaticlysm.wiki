@@ -15,4 +15,6 @@ Link to the license: https://fontawesome.com/license
 
 Electricity: https://fontawesome.com/icons/bolt?style=solid
 
+Tractor: https://fontawesome.com/icons/tractor?style=solid
+
 Food: https://fontawesome.com/icons/drumstick-bite?style=solid
