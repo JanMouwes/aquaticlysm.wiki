@@ -14,3 +14,5 @@ Storm alert: http://soundbible.com/302-Thunder-Clap.html
 Link to the license: https://fontawesome.com/license
 
 Electricity: https://fontawesome.com/icons/bolt?style=solid
+
+Food: https://fontawesome.com/icons/drumstick-bite?style=solid
