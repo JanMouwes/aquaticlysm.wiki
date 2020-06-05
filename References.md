@@ -19,4 +19,8 @@ Water: https://fontawesome.com/icons/tint?style=solid
 
 Tractor: https://fontawesome.com/icons/tractor?style=solid
 
-Food: https://fontawesome.com/icons/drumstick-bite?style=solid
+Food: https://fontawesome.com/icons/utensils?style=solid
+
+Plastic: https://fontawesome.com/icons/shopping-bag?style=solid
+
+Metal: https://fontawesome.com/icons/wrench?style=solid
