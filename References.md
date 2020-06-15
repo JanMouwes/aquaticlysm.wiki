@@ -1,3 +1,7 @@
+## Sources
+
+Flyweight Pattern: [Flyweight Pattern, Wikipedia](https://en.wikipedia.org/wiki/Flyweight_pattern)
+
 ## Music
 
 Start Menu: https://freesound.org/search/?q=ocean
