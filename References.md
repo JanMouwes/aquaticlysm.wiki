@@ -8,7 +8,24 @@ Trade alert: Mike Koenig - http://soundbible.com/1746-Ship-Bell.html
 
 Storm alert: http://soundbible.com/302-Thunder-Clap.html 
 
+## 3d-Assets
+
+Character: https://assetstore.unity.com/packages/3d/characters/humanoids/3dvoxel-character-villagers-free-158058
+
+## Shaders
+
+Outline Shader: https://assetstore.unity.com/packages/tools/particles-effects/quick-outline-115488
+
+## Animations
+
+Character animations: https://assetstore.unity.com/packages/3d/animations/basic-motions-free-pack-154271
+
+UI Animations: https://assetstore.unity.com/packages/tools/animation/itween-84
+
 ## Images and Icons
+
+Skybox: https://assetstore.unity.com/packages/2d/textures-materials/sky/8k-skybox-pack-free-150926
+
 
 ### Icon License
 Link to the license: https://fontawesome.com/license
